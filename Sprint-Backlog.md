@@ -11,3 +11,5 @@ As a competitor, I need different levels so that I have a fun incentive to look 
 As a paranoid female, I need the ability to have a private account so that I am not in fear of older men viewing my content or information.
 
 As a person that values their time, I need a strict word limit on posts, so that there is minimal spam and simplified content
+
+## Burndown Chart
