@@ -1,3 +1,8 @@
+# Agile Scrum Roles
+
+Dhruv - Product Owner, Scrum Master, Designer
+Odosa - Designer, Developer
+
 # User Stories
 
 As a teenage social media user I want a social media platform that is user-interactive so that I feel engaged with the content
