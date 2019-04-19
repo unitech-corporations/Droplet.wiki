@@ -5,4 +5,3 @@
 
 
 
-# Objectives for the Sprint
