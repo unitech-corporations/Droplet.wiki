@@ -12,4 +12,4 @@ As a paranoid female, I need the ability to have a private account so that I am 
 
 As a person that values their time, I need a strict word limit on posts, so that there is minimal spam and simplified content
 
-## Burndown Chart
+### Burndown Chart
