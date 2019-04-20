@@ -1,6 +1,21 @@
 ## Standup Meeting
 ![](https://i.postimg.cc/zGzFXvx4/20190412-084710.jpg)
 ## Objectives
+**Odosa**:
+1. Facebook Login 
+
+2. Likes and Dislikes
+
+3. Comments on other people's posts
+
+4. Have a word limit of 500 characters on the posts
+
+**Both Dhruv and Odosa**:
+1. Create an ability to add images to posts
+
+2. Have a points system:
+   * For each like you get on your post you receive 5 droplets
+   * For each dislike you receive you lose 1 droplet
 
 ## Blocking Issues
 
