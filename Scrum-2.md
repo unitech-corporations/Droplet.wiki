@@ -18,7 +18,6 @@
     * A burndown chart for scrum 2
     * A photo of the stand-up meeting
     * Blocking Issues of the Scrum
-    * Add the desired objectives of the Scrum 
     * Progress review so far of the Sprint
 
 
