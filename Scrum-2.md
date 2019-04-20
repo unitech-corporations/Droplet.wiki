@@ -6,6 +6,8 @@
 
 2. Once a user presses login to have a loading screen pop up while their credentials are being verified
 
+3. Have a word limit of 500 characters on the posts
+
 **Both Dhruv and Odosa**: 
 1. Designing
     * Blue Background screen with water droplets
