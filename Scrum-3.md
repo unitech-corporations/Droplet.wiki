@@ -8,14 +8,20 @@
 
 3. Comments on other people's posts
 
-4. Have a word limit of 500 characters on the posts
-
 **Both Dhruv and Odosa**:
 1. Create an ability to add images to posts
 
 2. Have a points system:
    * For each like you get on your post you receive 5 droplets
    * For each dislike you receive you lose 1 droplet
+
+**Dhruv**:
+1. Create a wiki page for Scrum #3 to include:
+   * A burndown chart
+   * Progress Review
+   * Objectives of the Scrum
+   * Photo of the Stand-up meeting
+
 
 ## Blocking Issues
 
