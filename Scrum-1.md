@@ -20,6 +20,7 @@
    * A burndown chart of the user stories completed this scrum
    * A photo of the stand-up meeting in the wiki
    * Blocking Issues for the scrum
+   * Desired objectives of the Scrum
 
 ## Blocking Issues
 
