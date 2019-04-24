@@ -1,9 +1,25 @@
 ## Standup Meeting
-
+![](https://i.postimg.cc/Hk2kMG36/IMG-1269.jpg)
 ## Objectives
+**Odosa**: Away
 
+**Dhruv**:
+1. Make sure Wiki pages are up to date
+2. Create Scrum 6 wiki page
+   * Standup Meeting
+   * Objectives
+   * Burndown Chart
+   * Progress Review
+3. Upload updated code to Github
+4. Add Background Music
+5. Start Presentation
+   * Humble Brag Section
+   * Show the Wiki for each scrum
+   * Scrum 1-6 pages (Talk about how the wiki is detailed enough to allow other developers to replicate our process and create a similar page)
+   * Burndown Chart
+   
 ## Blocking Issues
-
+1. Odosa is unfortunately away for this Scrum (Norval Mentorship Program Trip) and thus was unable to progress through any of his remaining objectives
 ## Progress Review
 
 ## Burndown Chart
