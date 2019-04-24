@@ -17,6 +17,9 @@
    * Show the Wiki for each scrum
    * Scrum 1-6 pages (Talk about how the wiki is detailed enough to allow other developers to replicate our process and create a similar page)
    * Burndown Chart
+   * User stories added and taken out
+   * Sprint Review and Retrospective
+       *Incomplete tasks due to __ circumstances (what we did differently from plan)
    
 ## Blocking Issues
 1. Odosa is unfortunately away for this Scrum (Norval Mentorship Program Trip) and thus was unable to progress through any of his remaining objectives
