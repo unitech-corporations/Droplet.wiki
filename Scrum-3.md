@@ -16,7 +16,6 @@
 
 **Dhruv**:
 1. Create a wiki page for Scrum #3 to include:
-   * A burndown chart
    * Progress Review
    * Objectives of the Scrum
    * Photo of the Stand-up meeting
