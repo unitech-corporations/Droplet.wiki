@@ -2,7 +2,6 @@
 ![](https://i.postimg.cc/zGzFXvx4/20190412-084710.jpg)
 ## Objectives
 **Odosa**:
-1. Facebook Login 
 
 2. Likes and Dislikes
 
