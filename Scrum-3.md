@@ -3,9 +3,7 @@
 ## Objectives
 **Odosa**:
 
-2. Likes and Dislikes
-
-3. Comments on other people's posts
+1. Likes and Dislikes
 
 **Both Dhruv and Odosa**:
 1. Create an ability to add images to posts
