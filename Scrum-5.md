@@ -21,7 +21,6 @@
 1. Add content for the Blocking Issues of Each Scrum
 
 2. Update Scrum #5 Wiki
-    * Burndown Chart
     * Stand-up meeting
     * Progress Review
  
