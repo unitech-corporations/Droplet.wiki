@@ -12,10 +12,9 @@
 
 **Dhruv**:
 
-    1. Burndown Chart
-    2. photo of the stand-up meeting
-    3. Progress Review
-    4. Add user stories about design in Sprint and Product Backlog
+    1. photo of the stand-up meeting
+    2. Progress Review
+    3. Add user stories about design in Sprint and Product Backlog
 
  
 
