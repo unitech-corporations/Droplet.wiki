@@ -8,7 +8,6 @@
 2. Create Scrum 6 wiki page
    * Standup Meeting
    * Objectives
-   * Burndown Chart
    * Progress Review
 3. Upload updated code to Github
 4. Add Background Music
