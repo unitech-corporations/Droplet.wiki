@@ -17,7 +17,6 @@
 
 **Dhruv**:
 1. Create a wiki page for Scrum 1 to include:
-   * A burndown chart of the user stories completed this scrum
    * A photo of the stand-up meeting in the wiki
    * Desired objectives of the Scrum
 
