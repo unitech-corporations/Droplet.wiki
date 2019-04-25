@@ -3,6 +3,16 @@
 ## Standup meeting
 ![](https://i.postimg.cc/P545Ghg7/20190404-135753.jpg)
 
+## Sprint Objectives
+
+1. Determine Our Finalized User Stories
+
+2. Delegate tasks, roles, and responsibilities
+
+3. Layout a relative timeline to what we want to accomplish in each scrum
+
+4. Choose a platform to maintain a communicative relationship (Slack and Text)
+
 # Sprint Backlog
 
 ### Agile Scrum Roles
