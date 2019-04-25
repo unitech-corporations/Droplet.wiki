@@ -1,6 +1,8 @@
 # Agile Scrum Roles
 
 Dhruv - Product Owner, Scrum Master, Designer
+
+
 Odosa - Designer, Developer
 
 # User Stories
