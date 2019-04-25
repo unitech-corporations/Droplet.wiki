@@ -13,6 +13,10 @@
 
 4. Choose a platform to maintain a communicative relationship (Slack and Text)
 
+5. Choose a name for our Social Media Page
+
+6. Determine how all the user stories will align to produce a fully functioning prototype by the end of the Sprint.
+
 # Sprint Backlog
 
 ### Agile Scrum Roles
