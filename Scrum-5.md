@@ -28,5 +28,4 @@
 
 ## Progress Review
 
-## Burndown Chart
 
