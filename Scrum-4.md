@@ -20,7 +20,5 @@
 
 
 ## Blocking Issues
-
+* No Blocking Issues this scrum
 ## Progress Review
-
-## Burndown Chart
