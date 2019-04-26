@@ -28,3 +28,10 @@
 ## Blocking Issues
 1. Odosa is unfortunately away for this Scrum (Norval Mentorship Program Trip) and thus was unable to progress through any of his remaining objectives
 ## Progress Review
+
+*  Wiki Content has been uploaded, with the progress from each scrum added after the discussed objectives of the standup meeting. Burndown Chart has been updated.
+
+* We have completed most of our user stories and are very happy with our product
+
+* Dhruv just started our presentation and is going over each wiki page to ensure that it comprises of a **detailed** yet **concise** summary of the efficient use of time and resources in each scrum and throughout the sprint.
+
