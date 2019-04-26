@@ -28,5 +28,3 @@
 ## Blocking Issues
 1. Odosa is unfortunately away for this Scrum (Norval Mentorship Program Trip) and thus was unable to progress through any of his remaining objectives
 ## Progress Review
-
-## Burndown Chart
