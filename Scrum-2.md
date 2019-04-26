@@ -29,4 +29,6 @@
 
 ## Progress Review
 
-A seperate login page with our logo and theme was created completing the newly added user story #8. Additionally, 1 of the 6 tabs was succesfully implemented with its own article.
+* A seperate login page with our logo and theme was created completing the newly added user story #8. Additionally, 1 of the 6 tabs was succesfully implemented with its own article.
+
+* Wiki Content has been uploaded, with the progress from this scrum added after the discussed objectives of the standup meeting. Burndown Chart has been updated.
