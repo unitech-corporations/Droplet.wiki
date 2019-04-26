@@ -26,6 +26,9 @@
  
 ## Blocking Issues
 
+* There was a problem with the login button which is not taking us to the right page even after troubleshooting the code and console. 
+
 ## Progress Review
 
 
+* Odosa was able to successfully combat the article issue we faced in Scrum 2 opening the gateway to a successful activation of all the other channels (not including the favourites). Currently, we are able to keep articles in the page with their summaries so that you can comment upon that topic. 
