@@ -25,4 +25,6 @@
 
 Odosa and I collectively decided to remove user stories 3, 5, 2 and transfer them to our second sprint. We both wanted to do the best work possible without rushing the process and thus believed we should minimize the features so that we focus more on the CSS and the tough back-end features already in the process of being implemented today. With a limited amount of time, six scrums, and complications with attendance and trips, it is not possible to comprehensively complete our user stories in the first sprint.  
 
+*  Wiki Content has been uploaded, with the progress from this scrum added after the discussed objectives of the standup meeting. Burndown Chart has been updated.
+
 * All of the objectives for this scrum were completed
