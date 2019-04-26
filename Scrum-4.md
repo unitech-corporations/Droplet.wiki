@@ -20,5 +20,5 @@
 
 
 ## Blocking Issues
-* No Blocking Issues this scrum
+* Only 45 minutes to go through the life cycle of a scrum
 ## Progress Review
