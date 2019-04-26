@@ -42,4 +42,4 @@ As a person that values their time, I need a strict word limit on posts, so that
 
 As a person that gets bored very easily I need non-lyrical background music so that I am more engaged with the website
 ## Burndown Chart
-
+![](https://i.postimg.cc/26sGpZwj/Screen-Shot-2019-04-25-at-10-40-26-PM.png)
