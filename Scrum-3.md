@@ -26,7 +26,7 @@
 
 * We have completed 3 user stories (User story #1, #4, and #6)
 
-*  Wiki Content has been uploaded, with the progress from each scrum added after the discussed topics of the standup meeting. Burndown Chart has been updated with several user stories already completed, but a few extra features will enhance the product.
+*  Wiki Content has been uploaded, with the progress from this scrum added after the discussed objectives of the standup meeting. Burndown Chart has been updated.
 
 * User story #7 was added as music is a huge facet of our target demographic's (Millennials & Gen Z) lives as they listen to music while studying, playing etc. According to many of them, it is what keeps them concentrated and engaged which will help our page gain more traction.
 
