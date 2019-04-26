@@ -6,9 +6,7 @@
 1. Update Profile Information to include:
    * The User's Level
    * Their connections 
-   * A button to add connections by adding their email 
    * Their # of droplets 
-   * A progress bar of the number of droplets they need to reach the next level
 
 **Both Dhruv and Odosa**:
 1. Create a Navigation Bar with the user's favourite channels and 2 default channels (User story 3)
@@ -22,4 +20,4 @@
 
 ## Blocking Issues
 
-## Burndown Chart
+* There seems to be a problem with the time that the tweets were posted at due to some sort of bug that is conflicting with the code. There were no errors in the console and we have pushed this blocking issue to the next scrum so that we can keep such a vital feature of our posts. 
