@@ -18,6 +18,11 @@ As a paranoid female, I need the ability to have a private account so that I am 
 
 As a person that values their time, I need a strict word limit on posts, so that there is minimal spam and simplified content
 
+As a person that gets bored very easily, I need non-lyrical background music so that I am more engaged with the website
+
+As a person that likes to create controversial discussions, I need articles that I can comment about so that I am able to indulge in these heated debates. 
+
+As an impatient person I need a loading/login screen so that I know that the screen is not frozen but rather loading my credentials.
 
 
 
