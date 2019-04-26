@@ -22,5 +22,11 @@
 
 
 ## Blocking Issues
-* We realized that having a word limit for this sprint was not a good idea as it conflicted with User story #6 which posts articles that obviously exceed that limit. 
+* We realized that having a word limit for this sprint was not a good idea as it conflicted with User story #6 which posts articles that obviously exceed that limit. Thus, we collectively decided on pushing that user story to the next sprint and potentially removing it altogether depending on user activity.
+
+
+* Currently, when you click on the article it takes you to a different page which was not what we desired. However, we are still working around how to get over that roadblock.
+
 ## Progress Review
+
+A seperate login page with our logo and theme was created completing the newly added user story #8. Additionally, 1 of the 6 tabs was succesfully implemented with its own article.
