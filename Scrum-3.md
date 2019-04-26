@@ -20,7 +20,13 @@
 
 
 ## Blocking Issues
-
+* Likes and Dislikes system was very difficult and combatted with many bugs that we weren't able to complete this scrum. 
 ## Progress Review
+* The epoch time problem for the posts has been fixed. 
 
+* We have completed 3 user stories (User story #1, #4, and #6)
+
+*  Wiki Content has been uploaded, with the progress from each scrum added after the discussed topics of the standup meeting. Burndown Chart has been updated with several user stories already completed, but a few extra features will enhance the product.
+
+* User story #7 was added as music is a huge facet of our target demographic's (millenials & Gen Z) lives as they listen to music while studying, playing etc. According to many of them, it is what keeps them concentrated and engaged which will help our page gain more traction.
 ## Burndown Chart
