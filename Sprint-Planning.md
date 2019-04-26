@@ -36,10 +36,10 @@ As a person with different and unique interests, I need to be able to favourite 
 
 As a competitor, I need different levels so that I have a fun incentive to look forward to
 
-As a paranoid female, I need the ability to have a private account so that I am not in fear of older men viewing my content or information.
-
 As a person that values their time, I need a strict word limit on posts, so that there is minimal spam and simplified content
 
 As a person that gets bored very easily I need non-lyrical background music so that I am more engaged with the website
+
+As a person that likes to create controversial discussions I need articles that I can comment about so that I am able to indulge in these heated debates. 
 ## Burndown Chart
 ![](https://i.postimg.cc/26sGpZwj/Screen-Shot-2019-04-25-at-10-40-26-PM.png)
