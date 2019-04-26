@@ -4,9 +4,7 @@
 **Odosa**: 
 1. Create a separate login page (home screen)
 
-2. Once a user presses login to have a loading screen pop up while their credentials are being verified
-
-3. Have a word limit of 500 characters on the posts
+2. Have a word limit of 500 characters on the posts
 
 **Both Dhruv and Odosa**: 
 1. Designing
@@ -24,7 +22,5 @@
 
 
 ## Blocking Issues
-
+* We realized that having a word limit for this sprint was not a good idea as it conflicted with User story #6 which posts articles that obviously exceed that limit. 
 ## Progress Review
-
-## Burndown Chart
