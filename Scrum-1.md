@@ -21,3 +21,8 @@
 ## Blocking Issues
 
 * There seems to be a problem with the time that the tweets were posted at due to some sort of bug that is conflicting with the code. There were no errors in the console and we have pushed this blocking issue to the next scrum so that we can keep such a vital feature of our posts. 
+
+## Progress Review
+
+* We created a profile page for everyone that is displayed in the top right and shows their level, # of droplets, connections (which is not activated) and the name and mission of our product. 
+
