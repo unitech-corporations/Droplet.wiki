@@ -40,7 +40,7 @@ As a person that gets bored very easily, I need non-lyrical background music so 
 
 As a person that likes to create controversial discussions, I need articles that I can comment about so that I am able to indulge in these heated debates. 
 
-As an impatient person I need a loading screen so that I know that the screen is not frozen but rather loading my credentials.
+As an impatient person I need a loading/login screen so that I know that the screen is not frozen but rather loading my credentials.
 
 ## Burndown Chart
 ![](https://i.postimg.cc/26sGpZwj/Screen-Shot-2019-04-25-at-10-40-26-PM.png)
