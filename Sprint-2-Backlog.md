@@ -8,21 +8,21 @@ User Story As a competitor, I need different levels so that I have a fun and rew
 
 User Story #4 As a person that likes to voice their concerns I need a system for Likes and Dislikes so that I can express my sentiments towards low or high-quality posts and be able to engage with my content. 
 
-User Story #5 Connections
+User Story #5 As a competitive teen that has an extensive friend group I need to be able to add connections so that I can view their profiles and levels so that I have an incentive to level up and post quality content. 
  
-User Story #6 Mission Statement
+User Story #6 As a person that is slow to understand function I need a mission statement on the homepage that educates me about the intended purpose of the website. 
 
-User Story #7 Animations
+User Story #7 As a person pleased with graphics I need cool animations so that I can stay engaged even without the most interesting topics. 
 
-User Story #8 Word Limit
+User Story #8 As a person that values their time, I need a strict word limit on posts, so that there is minimal spam and simplified content
 
-User Story #9 Private vs Public Channels
+User Story #9 As a meritocratic person I need exclusive private channels when you level up so that I am interacting with more like-minded and serious people.
 
-User Story #10 Favourite Channels
+User Story #10 As a 
 
 User Story #11 Mobile-Friendly
 
-User Story #12 Advertissements
+User Story #12 Advertisements
 
 Added User Stories
 
@@ -30,7 +30,7 @@ User Story #12 Games
 
 User Story #13 Dark mode
 
-User Story #14 Replies
+User Story #14 As a person that likes to create controversial discussions, I need comments that I can reply to so that I am able to directly indulge in these heated debates.
 
 User Story #15 Video Chat
 
