@@ -4,7 +4,7 @@ User Story #1 As an individual with an attention deficit I need a Daily Slidesho
 
 User Story #2 As a teen that loves consistency I need Loading Screen with cool droplet animations so that it fits the overall theme of the product and allows for an aesthetically pleasing webpage. 
 
-User Story #3 As
+User Story As a competitor, I need different levels so that I have a fun and rewarding incentive to look forward to and to challenge my friends. 
 
 User Story #4 Likes + Dislikes
 
