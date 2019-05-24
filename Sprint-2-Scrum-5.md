@@ -1,5 +1,5 @@
 ## Standup Meeting
-![](https://i.postimg.cc/qvMBnLpq/IMG-249949539-ED7-1.jpg)
+![](https://i.postimg.cc/zXqqZjb7/IMG-AE4-CF3-D0-CAEF-1.jpg)
 ## Objectives
 
 ## Blocking Issues
