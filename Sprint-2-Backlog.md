@@ -1,40 +1,74 @@
 ## User Stories
 
-User Story #1 As an individual with an attention deficit I need a Daily Slideshow of the featured articles so that I can gloss over them to see if any articles catch my attention. 
+**User Story #1** 
 
-User Story #2 As a teen that loves consistency I need Loading Screen with cool droplet animations so that it fits the overall theme of the product and allows for an aesthetically pleasing webpage. 
+As an individual with an attention deficit I need a Daily Slideshow of the featured articles so that I can gloss over them to see if any articles catch my attention. 
 
-User Story As a competitor, I need different levels so that I have a fun and rewarding incentive to look forward to and to challenge my friends. 
+**User Story #2** 
 
-User Story #4 As a person that likes to voice their concerns I need a system for Likes and Dislikes so that I can express my sentiments towards low or high-quality posts and be able to engage with my content. 
+As a teen that loves consistency I need Loading Screen with cool droplet animations so that it fits the overall theme of the product and allows for an aesthetically pleasing webpage. 
 
-User Story #5 As a competitive teen that has an extensive friend group I need to be able to add connections so that I can view their profiles and levels so that I have an incentive to level up and post quality content. 
+**User Story #3** 
+
+As a competitor, I need different levels so that I have a fun and rewarding incentive to look forward to and to challenge my friends. 
+
+**User Story #4** 
+
+As a person that likes to voice their concerns I need a system for Likes and Dislikes so that I can express my sentiments towards low or high-quality posts and be able to engage with my content. 
+
+**User Story #5** 
+
+As a competitive teen that has an extensive friend group I need to be able to add connections so that I can view their profiles and levels so that I have an incentive to level up and post quality content. 
  
-User Story #6 As a person that is slow to understand function I need a mission statement on the homepage that educates me about the intended purpose of the website. 
+**User Story #6** 
 
-User Story #7 As a person pleased with graphics I need cool animations so that I can stay engaged even without the most interesting topics. 
+As a person that is slow to understand function I need a mission statement on the homepage that educates me about the intended purpose of the website. 
 
-User Story #8 As a person that values their time, I need a strict word limit on posts, so that there is minimal spam and simplified content
+**User Story #7** 
 
-User Story #9 As a meritocratic person I need exclusive private channels when you level up so that I am interacting with more like-minded and serious people.
+As a person pleased with graphics I need cool animations so that I can stay engaged even without the most interesting topics. 
 
-User Story #10 As a 
+**User Story #8 **
 
-User Story #11 Mobile-Friendly
+As a person that values their time, I need a strict word limit on posts, so that there is minimal spam and simplified content
 
-User Story #12 Advertisements
+**User Story #9** 
 
-Added User Stories
+As a meritocratic person I need exclusive private channels when you level up so that I am interacting with more like-minded and serious people.
 
-User Story #12 Games
+**User Story #10** 
 
-User Story #13 Dark mode
+As a person with different and unique interests, I need to be able to favourite my channels so that I am engaging with personalized content and am able to actively discuss my interests
 
-User Story #14 As a person that likes to create controversial discussions, I need comments that I can reply to so that I am able to directly indulge in these heated debates.
+**User Story #11** 
 
-User Story #15 Video Chat
+Mobile-Friendly
 
-User Story #16 Drawings
+**User Story #12** 
+
+Advertisements
+
+### Added User Stories:
+
+**User Story #12** 
+
+Games
+
+**User Story #13** 
+
+Dark mode
+
+**User Story #14** 
+
+As a person that likes to create controversial discussions, I need comments that I can reply to so that I am able to directly indulge in these heated debates.
+
+**User Story #15** 
+
+Video Chat
+
+**User Story #16** 
+
+Drawings
 
 ## Burndown Chart
 
