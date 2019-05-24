@@ -1,1 +1,9 @@
-Objectives:
+## Standup Meeting
+
+
+## Roles
+
+
+## Objectives
+
+
