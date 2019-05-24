@@ -1,10 +1,10 @@
 ## User Stories
 
-User Story #1 Slideshow of Today's Articles
+User Story #1 As an individual with an attention deficit I need a Daily Slideshow of the featured articles so that I can gloss over them to see if any articles catch my attention. 
 
-User Story #2 Loading Screen with cool animations that fits the theme
+User Story #2 As a teen that loves consistency I need Loading Screen with cool droplet animations so that it fits the overall theme of the product and allows for an aesthetically pleasing webpage. 
 
-User Story #3 Levels
+User Story #3 As
 
 User Story #4 Likes + Dislikes
 
