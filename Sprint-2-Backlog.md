@@ -6,7 +6,7 @@ User Story #2 As a teen that loves consistency I need Loading Screen with cool d
 
 User Story As a competitor, I need different levels so that I have a fun and rewarding incentive to look forward to and to challenge my friends. 
 
-User Story #4 Likes + Dislikes
+User Story #4 As a person that likes to voice their concerns I need a system for Likes and Dislikes so that I can express my sentiments towards low or high-quality posts and be able to engage with my content. 
 
 User Story #5 Connections
  
