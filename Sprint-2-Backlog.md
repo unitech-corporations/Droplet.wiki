@@ -28,7 +28,7 @@ As a person that is slow to understand function I need a mission statement on th
 
 As a person pleased with graphics I need cool animations so that I can stay engaged even without the most interesting topics. 
 
-**User Story #8 **
+**User Story #8**
 
 As a person that values their time, I need a strict word limit on posts, so that there is minimal spam and simplified content
 
