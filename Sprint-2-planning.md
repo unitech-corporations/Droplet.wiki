@@ -1,14 +1,7 @@
 ## Standup Meeting
 ![](https://i.postimg.cc/9fjg4xdw/IMG-1282.jpg)
 
-# Sprint 2 Backlog
-
-## Agile Scrum Roles
-
-###Dhruv Sharma: Scrum Master & Product Owner
-
-###Odosa Obasuyi: Developer
-
+## Sprint Objectives
 
 ## Objectives
 
@@ -23,6 +16,14 @@ Choose a platform to maintain a communicative relationship (Slack and Text)
 Choose a name for our Social Media Page
 
 Determine how all the user stories will align to produce a fully functioning and enhanced product by the end of the Sprint.
+
+# Sprint 2 Backlog
+
+## Agile Scrum Roles
+
+###Dhruv Sharma: Scrum Master & Product Owner
+
+###Odosa Obasuyi: Developer
 
 ## User Stories
 
