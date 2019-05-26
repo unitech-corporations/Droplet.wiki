@@ -21,9 +21,9 @@ Determine how all the user stories will align to produce a fully functioning and
 
 ## Agile Scrum Roles
 
-###Dhruv Sharma: Scrum Master & Product Owner
+### Dhruv Sharma: Scrum Master & Product Owner
 
-###Odosa Obasuyi: Developer
+### Odosa Obasuyi: Developer
 
 ## User Stories
 
