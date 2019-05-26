@@ -71,10 +71,6 @@ As a person with different and unique interests, I need to be able to favourite 
 
 Mobile-Friendly
 
-**User Story #12** 
-
-Advertisements
-
 ### Added User Stories:
 
 **User Story #12** 
@@ -95,7 +91,7 @@ Video Chat
 
 **User Story #16** 
 
-Drawings
+Editing your comment
 
 ## Burndown Chart
 
