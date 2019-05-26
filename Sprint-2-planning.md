@@ -69,17 +69,17 @@ As a person with different and unique interests, I need to be able to favourite 
 
 **User Story #11** 
 
-Mobile-Friendly
+As a mobile user I need the product to be compatible and formattable to my mobile device so that I am able to enjoy the rich features and debates. 
 
 ### Added User Stories:
 
 **User Story #12** 
 
-Games
+As an easily distracted teenager, I need games to diversify the experience and allow for me to exert my rage over a game rather than on a person. 
 
 **User Story #13** 
 
-Dark mode
+As an avid nighttime social media enthusiast I need a dark mode option so that my eyes are adjusted and I can easily fall asleep at night. 
 
 **User Story #14** 
 
@@ -87,11 +87,11 @@ As a person that likes to create controversial discussions, I need comments that
 
 **User Story #15** 
 
-Video Chat
+As a person that is slow to understand intonation and sarcasm over text, I need video chat so that I am able to connect and understand debates easily. 
 
 **User Story #16** 
 
-Editing your comment
+As a person that makes rash comments, I need the ability to edit posts so that I can take back or atone for harsh comments. 
 
 ## Burndown Chart
 
