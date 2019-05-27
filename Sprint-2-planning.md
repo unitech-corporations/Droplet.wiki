@@ -29,11 +29,11 @@ Determine how all the user stories will align to produce a fully functioning and
 
 **User Story #1** 
 
-As an individual with an attention deficit I need a Daily Slideshow of the featured articles so that I can gloss over them to see if any articles catch my attention. 
+As an individual with an attention deficit, I need a Daily Slideshow of the featured articles so that I can gloss over them to see if any articles catch my attention. 
 
 **User Story #2** 
 
-As a teen that loves consistency I need Loading Screen with cool droplet animations so that it fits the overall theme of the product and allows for an aesthetically pleasing webpage. 
+As a teen that loves consistency, I need Loading Screen with cool droplet animations so that it fits the overall theme of the product and allows for an aesthetically pleasing webpage. 
 
 **User Story #3** 
 
@@ -55,43 +55,26 @@ As a person that is slow to understand function I need a mission statement on th
 
 As a person pleased with graphics I need cool animations so that I can stay engaged even without the most interesting topics. 
 
-**User Story #8**
-
-As a person that values their time, I need a strict word limit on posts, so that there is minimal spam and simplified content
-
-**User Story #9** 
-
-As a meritocratic person I need exclusive private channels when you level up so that I am interacting with more like-minded and serious people.
-
-**User Story #10** 
-
-As a person with different and unique interests, I need to be able to favourite my channels so that I am engaging with personalized content and am able to actively discuss my interests
-
-**User Story #11** 
-
-As a mobile user I need the product to be compatible and formattable to my mobile device so that I am able to enjoy the rich features and debates. 
 
 ### Added User Stories:
 
-**User Story #12** 
+**User Story #8** 
+
+As a mobile user I need the product to be compatible and formattable to my mobile device so that I am able to enjoy the rich features and debates. 
+
+**User Story #9** 
 
 As an easily distracted teenager, I need games to diversify the experience and allow for me to exert my rage over a game rather than on a person. 
 
-**User Story #13** 
+**User Story #10** 
 
 As an avid nighttime social media enthusiast I need a dark mode option so that my eyes are adjusted and I can easily fall asleep at night. 
 
-**User Story #14** 
-
-As a person that likes to create controversial discussions, I need comments that I can reply to so that I am able to directly indulge in these heated debates.
-
-**User Story #15** 
+**User Story #11** 
 
 As a person that is slow to understand intonation and sarcasm over text, I need video chat so that I am able to connect and understand debates easily. 
 
-**User Story #16** 
 
-As a person that makes rash comments, I need the ability to edit posts so that I can take back or atone for harsh comments. 
 
 ## Burndown Chart
 
