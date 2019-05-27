@@ -6,7 +6,9 @@
 
 * Code the connections feature to allow for connected users that can view each other's profiles
 
-* Complete the newly added user story which allows users to edit posts. 
+* Keep working on Likes 
+
+* Keep creating incentives for levels
 
 **Dhruv:**
 
