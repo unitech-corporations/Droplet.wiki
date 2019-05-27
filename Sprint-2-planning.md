@@ -79,4 +79,4 @@ As a person that is slow to understand intonation and sarcasm over text, I need 
 ## Burndown Chart
 
 
-
+![](https://i.postimg.cc/7Z0zfT2s/Screen-Shot-2019-05-26-at-11-09-35-PM.png)
