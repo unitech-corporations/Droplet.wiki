@@ -34,3 +34,5 @@ Droplet encountered countless blocking issues in Scrum 2 mostly regarding the Li
 Speculative progress was in supply for scrum 2 as the Droplet team cut down on two unhelpful user stories in the word limit which doesn't allow people to write out all the facts and deliver a compelling argument as well as the ability to favourite channels which doesn't really make sense at this stage largely in part to the clarity as there are not many channels. 
 
 Droplet's Sprint Backlog welcomed a new user story which was Dark mode as through target market research we found that many users tend to excercise these apps in the night which can harm their eyes and ability to sleep, thus Odosa and Dhruv were able to add and complete this user story in Scrum 2. The second user story that replaced the removed ones was an incorporation of the mission statement to allow users to understand our purpose which would allow them to indulge in a more concentrated and intended approach with our webpage. 
+
+Unfortunately, the likes system was not completed and will be progressed in the following scrum due to the magnitude of blocking issues it brings. 
