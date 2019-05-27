@@ -36,6 +36,8 @@
 
 After conducting a successful and concise standup meeting which entailed of a deeper understanding and vision of our product Dhruv was able to sum it up in the scrum 1 wiki and tabulate the 1.5 user stories completed. Furthermore, after completing his self-assigned tasks Dhruv assisted Odosa in tinkering with the design of the slideshow and overcoming the minor bugs. 
 
+* Wiki Content has been uploaded, with the progress from this scrum added after the discussed objectives of the standup meeting. Burndown Chart has been updated.
+
 ## Blocking Issues
 
 Odosa and Dhruv encountered many difficulties incorporating quality advertisements in this scrum and in the process realized that it was best to keep them away from the webpage this sprint due to the lack of popularity ads have on consumers. 
