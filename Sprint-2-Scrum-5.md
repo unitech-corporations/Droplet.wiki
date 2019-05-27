@@ -6,10 +6,24 @@
 
 * Continue working on troubleshooting Likes and Dislikes
 
-* Fix Video Chat
+* Fix Video Chat issue as only user's face shows up
+
+**Dhruv:**
+
+* Scrum 5 wiki
+  * Standup Meeting
+  * Progress Review
+  * Objectives
+  * Blocking Issues
+
+* Update Sprint Burndown Chart
+
+* Work with Odosa to accelerate progress
 
 ## Blocking Issues
 
-Video Chat is only showing your own 
+Video Chat is only showing your own face rather than your partner's. Our troubleshooting hasn't brought any luck as we are still diagnosing the situation. 
 
 ## Progress Review
+
+As we decided to remove private messaging and levels in the previous scrums the need for connections isn't present. For that reason, we believe that our time needs to be focused on other topics. Wiki Content has been uploaded, with the progress from this scrum added after the discussed objectives of the standup meeting. Burndown Chart has been updated. 
