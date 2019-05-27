@@ -25,7 +25,19 @@
     * Standup meeting and photo 
 
 3. Work with Odosa to accelerate his progress
- 
-## Blocking Issues
 
 ## Progress Review
+
+**Odosa -**
+
+ Today's scrum resulted in great progress with Odosa's greatest success in creating a mesmerizing slideshow of photos of today's favourite articles. This slideshow was designed well using CSS and although many unexpected bugs delayed today's progress it was a successful day. In addition, with the minutes counting down Odosa was able to come up with a clutch performance delivering mobile-friendly channel tabs and text with the other 2/3 of the screen scheduled for next scrum.
+
+**Dhruv - ** 
+
+After conducting a successful and concise standup meeting which entailed of a deeper understanding and vision of our product Dhruv was able to sum it up in the scrum 1 wiki and tabulate the 1.5 user stories completed. Furthermore, after completing his self-assigned tasks Dhruv assisted Odosa in tinkering with the design of the slideshow and overcoming the minor bugs. 
+
+## Blocking Issues
+
+Odosa and Dhruv encountered many difficulties incorporating quality advertisements in this scrum and in the process realized that it was best to keep them away from the webpage this sprint due to the lack of popularity ads have on consumers. 
+
+Time was the major blocking issue which resulted in an absence of redesigning channel pages. Additionally, 2/3 of the screen was not formatted to mobile and smaller screens because of the lack of time associated with the sprint. However, this issue will be swiftly handled in the coming sprints. 
